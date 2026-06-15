@@ -1,0 +1,180 @@
+1776814412.269820 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    PRM: Starting planning with 2 states already in datastructure
+Info:    PRM: Created 87 states
+Info:    Solution found in 0.008134 seconds
+[INFO] [1776814412.329115066] [path_publisher_prm]: RESULT,planner=AdaptiveRRT,time_ms=8.71,path_length=22.93,smoothness=11.2234,success=1
+[INFO] [1776814412.329564872] [path_publisher_prm]: OMPL PRM found a maze path with 100 states in 8.71 ms
+1776814412.577420 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    PRM: Starting planning with 2 states already in datastructure
+Info:    PRM: Created 165 states
+Info:    Solution found in 0.012091 seconds
+[INFO] [1776814412.647016398] [path_publisher_prm]: RESULT,planner=AdaptiveRRT,time_ms=12.85,path_length=21.38,smoothness=12.8160,success=1
+[INFO] [1776814412.648260242] [path_publisher_prm]: OMPL PRM found a maze path with 100 states in 12.85 ms
+1776814412.948932 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    PRM: Starting planning with 2 states already in datastructure
+Info:    PRM: Created 105 states
+Info:    Solution found in 0.008079 seconds
+[INFO] [1776814413.009216488] [path_publisher_prm]: RESULT,planner=AdaptiveRRT,time_ms=8.84,path_length=22.67,smoothness=11.8616,success=1
+[INFO] [1776814413.009636900] [path_publisher_prm]: OMPL PRM found a maze path with 100 states in 8.84 ms
+1776814413.322262 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    PRM: Starting planning with 2 states already in datastructure
+Info:    PRM: Created 32 states
+Info:    Solution found in 0.007315 seconds
+[INFO] [1776814413.383579176] [path_publisher_prm]: RESULT,planner=AdaptiveRRT,time_ms=8.07,path_length=28.73,smoothness=10.0444,success=1
+[INFO] [1776814413.385167393] [path_publisher_prm]: OMPL PRM found a maze path with 100 states in 8.07 ms
+1776814413.661306 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    PRM: Starting planning with 2 states already in datastructure
+Info:    PRM: Created 96 states
+Info:    Solution found in 0.012422 seconds
+[INFO] [1776814413.739901921] [path_publisher_prm]: RESULT,planner=AdaptiveRRT,time_ms=13.24,path_length=24.27,smoothness=10.6032,success=1
+[INFO] [1776814413.740618509] [path_publisher_prm]: OMPL PRM found a maze path with 100 states in 13.24 ms
+1776814414.043578 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    PRM: Starting planning with 2 states already in datastructure
+Info:    PRM: Created 72 states
+Info:    Solution found in 0.004638 seconds
+[INFO] [1776814414.083730689] [path_publisher_prm]: RESULT,planner=AdaptiveRRT,time_ms=4.93,path_length=20.85,smoothness=12.0308,success=1
+[INFO] [1776814414.084658301] [path_publisher_prm]: OMPL PRM found a maze path with 100 states in 4.93 ms
+1776814414.381267 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    PRM: Starting planning with 2 states already in datastructure
+Info:    PRM: Created 91 states
+Info:    Solution found in 0.007442 seconds
+[INFO] [1776814414.433232701] [path_publisher_prm]: RESULT,planner=AdaptiveRRT,time_ms=7.94,path_length=24.17,smoothness=11.9367,success=1
+[INFO] [1776814414.433507163] [path_publisher_prm]: OMPL PRM found a maze path with 100 states in 7.94 ms
+1776814414.775021 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    PRM: Starting planning with 2 states already in datastructure
+Info:    PRM: Created 138 states
+Info:    Solution found in 0.006913 seconds
+[INFO] [1776814414.829632881] [path_publisher_prm]: RESULT,planner=AdaptiveRRT,time_ms=7.23,path_length=20.95,smoothness=10.8919,success=1
+[INFO] [1776814414.830052981] [path_publisher_prm]: OMPL PRM found a maze path with 100 states in 7.23 ms
+1776814415.074540 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    PRM: Starting planning with 2 states already in datastructure
+Info:    PRM: Created 173 states
+Info:    Solution found in 0.006717 seconds
+[INFO] [1776814415.128978906] [path_publisher_prm]: RESULT,planner=AdaptiveRRT,time_ms=6.98,path_length=20.38,smoothness=10.8084,success=1
+[INFO] [1776814415.129405370] [path_publisher_prm]: OMPL PRM found a maze path with 100 states in 6.98 ms
+1776814415.414435 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    PRM: Starting planning with 2 states already in datastructure
+Info:    PRM: Created 46 states
+Info:    Solution found in 0.006084 seconds
+[INFO] [1776814415.470248107] [path_publisher_prm]: RESULT,planner=AdaptiveRRT,time_ms=6.86,path_length=27.83,smoothness=11.5632,success=1
+[INFO] [1776814415.470772365] [path_publisher_prm]: OMPL PRM found a maze path with 100 states in 6.86 ms
+1776814415.701290 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    PRM: Starting planning with 2 states already in datastructure
+Info:    PRM: Created 220 states
+Info:    Solution found in 0.009093 seconds
+[INFO] [1776814415.762571026] [path_publisher_prm]: RESULT,planner=AdaptiveRRT,time_ms=9.95,path_length=21.08,smoothness=11.2520,success=1
+[INFO] [1776814415.762974550] [path_publisher_prm]: OMPL PRM found a maze path with 100 states in 9.95 ms
+1776814415.991677 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    PRM: Starting planning with 2 states already in datastructure
+Info:    PRM: Created 210 states
+Info:    Solution found in 0.011305 seconds
+[INFO] [1776814416.058683161] [path_publisher_prm]: RESULT,planner=AdaptiveRRT,time_ms=12.30,path_length=20.67,smoothness=10.6583,success=1
+[INFO] [1776814416.059031185] [path_publisher_prm]: OMPL PRM found a maze path with 100 states in 12.30 ms
+1776814416.281472 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    PRM: Starting planning with 2 states already in datastructure
+Info:    PRM: Created 159 states
+Info:    Solution found in 0.005658 seconds
+[INFO] [1776814416.330805306] [path_publisher_prm]: RESULT,planner=AdaptiveRRT,time_ms=5.94,path_length=24.54,smoothness=13.9470,success=1
+[INFO] [1776814416.331091256] [path_publisher_prm]: OMPL PRM found a maze path with 100 states in 5.94 ms
+1776814416.612111 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    PRM: Starting planning with 2 states already in datastructure
+Info:    PRM: Created 144 states
+Info:    Solution found in 0.016387 seconds
+[INFO] [1776814416.694944050] [path_publisher_prm]: RESULT,planner=AdaptiveRRT,time_ms=17.41,path_length=21.26,smoothness=10.3048,success=1
+[INFO] [1776814416.695377055] [path_publisher_prm]: OMPL PRM found a maze path with 100 states in 17.41 ms
+1776814416.922861 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    PRM: Starting planning with 2 states already in datastructure
+Info:    PRM: Created 165 states
+Info:    Solution found in 0.005763 seconds
+[INFO] [1776814416.976808550] [path_publisher_prm]: RESULT,planner=AdaptiveRRT,time_ms=6.11,path_length=20.81,smoothness=10.6771,success=1
+[INFO] [1776814416.977359325] [path_publisher_prm]: OMPL PRM found a maze path with 100 states in 6.11 ms
+1776814417.226217 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    PRM: Starting planning with 2 states already in datastructure
+Info:    PRM: Created 137 states
+Info:    Solution found in 0.007068 seconds
+[INFO] [1776814417.288944402] [path_publisher_prm]: RESULT,planner=AdaptiveRRT,time_ms=8.29,path_length=22.81,smoothness=11.9304,success=1
+[INFO] [1776814417.289297892] [path_publisher_prm]: OMPL PRM found a maze path with 100 states in 8.29 ms
+1776814417.642103 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    PRM: Starting planning with 2 states already in datastructure
+Info:    PRM: Created 162 states
+Info:    Solution found in 0.028698 seconds
+[INFO] [1776814417.748123609] [path_publisher_prm]: RESULT,planner=AdaptiveRRT,time_ms=30.74,path_length=20.78,smoothness=10.8744,success=1
+[INFO] [1776814417.749653272] [path_publisher_prm]: OMPL PRM found a maze path with 100 states in 30.74 ms
+1776814418.145638 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    PRM: Starting planning with 2 states already in datastructure
+Info:    PRM: Created 133 states
+Info:    Solution found in 0.012522 seconds
+[INFO] [1776814418.202826944] [path_publisher_prm]: RESULT,planner=AdaptiveRRT,time_ms=13.46,path_length=20.72,smoothness=10.4401,success=1
+[INFO] [1776814418.203141804] [path_publisher_prm]: OMPL PRM found a maze path with 100 states in 13.46 ms
+1776814418.533429 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    PRM: Starting planning with 2 states already in datastructure
+Info:    PRM: Created 343 states
+Info:    Solution found in 0.013612 seconds
+[INFO] [1776814418.603129669] [path_publisher_prm]: RESULT,planner=AdaptiveRRT,time_ms=14.13,path_length=20.03,smoothness=11.8640,success=1
+[INFO] [1776814418.603919047] [path_publisher_prm]: OMPL PRM found a maze path with 100 states in 14.13 ms
+1776814418.949786 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    PRM: Starting planning with 2 states already in datastructure
+Info:    PRM: Created 62 states
+Info:    Solution found in 0.015366 seconds
+[INFO] [1776814419.035732544] [path_publisher_prm]: RESULT,planner=AdaptiveRRT,time_ms=16.85,path_length=26.39,smoothness=12.3960,success=1
+[INFO] [1776814419.036899131] [path_publisher_prm]: OMPL PRM found a maze path with 100 states in 16.85 ms
+1776814419.363974 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    PRM: Starting planning with 2 states already in datastructure
+Info:    PRM: Created 151 states
+Info:    Solution found in 0.008364 seconds
+[INFO] [1776814419.432804345] [path_publisher_prm]: RESULT,planner=AdaptiveRRT,time_ms=10.37,path_length=21.88,smoothness=13.5306,success=1
+[INFO] [1776814419.433464195] [path_publisher_prm]: OMPL PRM found a maze path with 100 states in 10.37 ms
+1776814419.741339 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    PRM: Starting planning with 2 states already in datastructure
+Info:    PRM: Created 79 states
+Info:    Solution found in 0.018624 seconds
+[INFO] [1776814419.819447322] [path_publisher_prm]: RESULT,planner=AdaptiveRRT,time_ms=19.69,path_length=22.73,smoothness=12.4781,success=1
+[INFO] [1776814419.820006961] [path_publisher_prm]: OMPL PRM found a maze path with 100 states in 19.69 ms
+1776814420.127067 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    PRM: Starting planning with 2 states already in datastructure
+Info:    PRM: Created 110 states
+Info:    Solution found in 0.007621 seconds
+[INFO] [1776814420.193752749] [path_publisher_prm]: RESULT,planner=AdaptiveRRT,time_ms=8.01,path_length=25.31,smoothness=11.6428,success=1
+[INFO] [1776814420.194506892] [path_publisher_prm]: OMPL PRM found a maze path with 100 states in 8.01 ms
+1776814420.518104 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    PRM: Starting planning with 2 states already in datastructure
+Info:    PRM: Created 40 states
+Info:    Solution found in 0.004785 seconds
+[INFO] [1776814420.574934144] [path_publisher_prm]: RESULT,planner=AdaptiveRRT,time_ms=5.34,path_length=26.31,smoothness=11.5817,success=1
+[INFO] [1776814420.575247466] [path_publisher_prm]: OMPL PRM found a maze path with 100 states in 5.34 ms
+1776814420.989199 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    PRM: Starting planning with 2 states already in datastructure
+Info:    PRM: Created 125 states
+Info:    Solution found in 0.007916 seconds
+[INFO] [1776814421.044823267] [path_publisher_prm]: RESULT,planner=AdaptiveRRT,time_ms=8.39,path_length=22.43,smoothness=11.2904,success=1
+[INFO] [1776814421.045431791] [path_publisher_prm]: OMPL PRM found a maze path with 100 states in 8.39 ms
+1776814421.350588 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    PRM: Starting planning with 2 states already in datastructure
+Info:    PRM: Created 47 states
+Info:    Solution found in 0.003422 seconds
+[INFO] [1776814421.404505935] [path_publisher_prm]: RESULT,planner=AdaptiveRRT,time_ms=3.84,path_length=27.57,smoothness=11.3138,success=1
+[INFO] [1776814421.404848195] [path_publisher_prm]: OMPL PRM found a maze path with 100 states in 3.84 ms
+1776814421.651600 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    PRM: Starting planning with 2 states already in datastructure
+Info:    PRM: Created 49 states
+Info:    Solution found in 0.016578 seconds
+[INFO] [1776814421.751842668] [path_publisher_prm]: RESULT,planner=AdaptiveRRT,time_ms=17.58,path_length=24.51,smoothness=11.9971,success=1
+[INFO] [1776814421.753981239] [path_publisher_prm]: OMPL PRM found a maze path with 100 states in 17.58 ms
+1776814422.119400 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    PRM: Starting planning with 2 states already in datastructure
+Info:    PRM: Created 37 states
+Info:    Solution found in 0.003535 seconds
+[INFO] [1776814422.162389090] [path_publisher_prm]: RESULT,planner=AdaptiveRRT,time_ms=4.06,path_length=27.16,smoothness=10.6377,success=1
+[INFO] [1776814422.163024362] [path_publisher_prm]: OMPL PRM found a maze path with 100 states in 4.06 ms
+1776814422.449217 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    PRM: Starting planning with 2 states already in datastructure
+Info:    PRM: Created 145 states
+Info:    Solution found in 0.023042 seconds
+[INFO] [1776814422.532584291] [path_publisher_prm]: RESULT,planner=AdaptiveRRT,time_ms=24.29,path_length=23.45,smoothness=11.7563,success=1
+[INFO] [1776814422.535677711] [path_publisher_prm]: OMPL PRM found a maze path with 100 states in 24.29 ms
+1776814422.952743 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    PRM: Starting planning with 2 states already in datastructure
+Info:    PRM: Created 242 states
+Info:    Solution found in 0.011003 seconds
+[INFO] [1776814423.026285783] [path_publisher_prm]: RESULT,planner=AdaptiveRRT,time_ms=11.49,path_length=21.08,smoothness=11.8400,success=1
+[INFO] [1776814423.026646353] [path_publisher_prm]: OMPL PRM found a maze path with 100 states in 11.49 ms

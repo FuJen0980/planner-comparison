@@ -1,0 +1,240 @@
+1776814446.724023 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    RRT: Starting planning with 1 states already in datastructure
+Info:    RRT: Created 1002 states
+Info:    Solution found in 0.010379 seconds
+[INFO] [1776814446.767531888] [path_publisher_adaptive_rrt]: ADAPTIVE_DEBUG,best_dist=0.000,stagnant_steps=0,goal_bias=0.350
+[INFO] [1776814446.768345408] [path_publisher_adaptive_rrt]: Adaptive RRT solved after 0.20 s with goal bias 0.350
+[INFO] [1776814446.781601360] [path_publisher_adaptive_rrt]: RESULT,planner=AdaptiveRRT,time_ms=14.18,path_length=27.13,smoothness=43.2086,success=1
+[INFO] [1776814446.782393243] [path_publisher_adaptive_rrt]: Adaptive Goal-Biased RRT found a maze path with 100 states in 14.18 ms
+1776814447.004499 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    RRT: Starting planning with 1 states already in datastructure
+Info:    RRT: Created 780 states
+Info:    Solution found in 0.003964 seconds
+[INFO] [1776814447.053395947] [path_publisher_adaptive_rrt]: ADAPTIVE_DEBUG,best_dist=0.000,stagnant_steps=0,goal_bias=0.350
+[INFO] [1776814447.053891942] [path_publisher_adaptive_rrt]: Adaptive RRT solved after 0.20 s with goal bias 0.350
+[INFO] [1776814447.060104823] [path_publisher_adaptive_rrt]: RESULT,planner=AdaptiveRRT,time_ms=5.58,path_length=28.44,smoothness=48.9438,success=1
+[INFO] [1776814447.060403774] [path_publisher_adaptive_rrt]: Adaptive Goal-Biased RRT found a maze path with 100 states in 5.58 ms
+1776814447.285985 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    RRT: Starting planning with 1 states already in datastructure
+Info:    RRT: Created 740 states
+Info:    Solution found in 0.002710 seconds
+[INFO] [1776814447.321252586] [path_publisher_adaptive_rrt]: ADAPTIVE_DEBUG,best_dist=0.000,stagnant_steps=0,goal_bias=0.350
+[INFO] [1776814447.321496748] [path_publisher_adaptive_rrt]: Adaptive RRT solved after 0.20 s with goal bias 0.350
+[INFO] [1776814447.326583916] [path_publisher_adaptive_rrt]: RESULT,planner=AdaptiveRRT,time_ms=3.75,path_length=32.57,smoothness=45.9476,success=1
+[INFO] [1776814447.327018173] [path_publisher_adaptive_rrt]: Adaptive Goal-Biased RRT found a maze path with 100 states in 3.75 ms
+1776814447.587678 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    RRT: Starting planning with 1 states already in datastructure
+Info:    RRT: Created 659 states
+Info:    Solution found in 0.012796 seconds
+[INFO] [1776814447.672140380] [path_publisher_adaptive_rrt]: ADAPTIVE_DEBUG,best_dist=0.000,stagnant_steps=0,goal_bias=0.350
+[INFO] [1776814447.675492651] [path_publisher_adaptive_rrt]: Adaptive RRT solved after 0.20 s with goal bias 0.350
+[INFO] [1776814447.694699646] [path_publisher_adaptive_rrt]: RESULT,planner=AdaptiveRRT,time_ms=22.03,path_length=30.58,smoothness=41.6110,success=1
+[INFO] [1776814447.696069875] [path_publisher_adaptive_rrt]: Adaptive Goal-Biased RRT found a maze path with 100 states in 22.03 ms
+1776814448.002768 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    RRT: Starting planning with 1 states already in datastructure
+Info:    RRT: Created 589 states
+Info:    Solution found in 0.003602 seconds
+[INFO] [1776814448.045988833] [path_publisher_adaptive_rrt]: ADAPTIVE_DEBUG,best_dist=0.000,stagnant_steps=0,goal_bias=0.350
+[INFO] [1776814448.046421994] [path_publisher_adaptive_rrt]: Adaptive RRT solved after 0.20 s with goal bias 0.350
+[INFO] [1776814448.054178814] [path_publisher_adaptive_rrt]: RESULT,planner=AdaptiveRRT,time_ms=5.33,path_length=26.28,smoothness=37.4006,success=1
+[INFO] [1776814448.054899450] [path_publisher_adaptive_rrt]: Adaptive Goal-Biased RRT found a maze path with 100 states in 5.33 ms
+1776814448.297935 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    RRT: Starting planning with 1 states already in datastructure
+Info:    RRT: Created 778 states
+Info:    Solution found in 0.004813 seconds
+[INFO] [1776814448.343299178] [path_publisher_adaptive_rrt]: ADAPTIVE_DEBUG,best_dist=0.000,stagnant_steps=0,goal_bias=0.350
+[INFO] [1776814448.344483582] [path_publisher_adaptive_rrt]: Adaptive RRT solved after 0.20 s with goal bias 0.350
+[INFO] [1776814448.353571310] [path_publisher_adaptive_rrt]: RESULT,planner=AdaptiveRRT,time_ms=7.99,path_length=31.21,smoothness=44.8455,success=1
+[INFO] [1776814448.354050542] [path_publisher_adaptive_rrt]: Adaptive Goal-Biased RRT found a maze path with 100 states in 7.99 ms
+1776814448.626553 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    RRT: Starting planning with 1 states already in datastructure
+Info:    RRT: Created 628 states
+Info:    Solution found in 0.002642 seconds
+[INFO] [1776814448.670688586] [path_publisher_adaptive_rrt]: ADAPTIVE_DEBUG,best_dist=0.000,stagnant_steps=0,goal_bias=0.350
+[INFO] [1776814448.670958927] [path_publisher_adaptive_rrt]: Adaptive RRT solved after 0.20 s with goal bias 0.350
+[INFO] [1776814448.676104420] [path_publisher_adaptive_rrt]: RESULT,planner=AdaptiveRRT,time_ms=3.57,path_length=23.63,smoothness=28.8716,success=1
+[INFO] [1776814448.676604947] [path_publisher_adaptive_rrt]: Adaptive Goal-Biased RRT found a maze path with 100 states in 3.57 ms
+1776814448.917908 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    RRT: Starting planning with 1 states already in datastructure
+Info:    RRT: Created 708 states
+Info:    Solution found in 0.003295 seconds
+[INFO] [1776814448.964283506] [path_publisher_adaptive_rrt]: ADAPTIVE_DEBUG,best_dist=0.000,stagnant_steps=0,goal_bias=0.350
+[INFO] [1776814448.964581281] [path_publisher_adaptive_rrt]: Adaptive RRT solved after 0.20 s with goal bias 0.350
+[INFO] [1776814448.969649122] [path_publisher_adaptive_rrt]: RESULT,planner=AdaptiveRRT,time_ms=4.31,path_length=30.26,smoothness=49.1766,success=1
+[INFO] [1776814448.969867651] [path_publisher_adaptive_rrt]: Adaptive Goal-Biased RRT found a maze path with 100 states in 4.31 ms
+1776814449.187099 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    RRT: Starting planning with 1 states already in datastructure
+Info:    RRT: Created 817 states
+Info:    Solution found in 0.004049 seconds
+[INFO] [1776814449.231815266] [path_publisher_adaptive_rrt]: ADAPTIVE_DEBUG,best_dist=0.000,stagnant_steps=0,goal_bias=0.350
+[INFO] [1776814449.232184823] [path_publisher_adaptive_rrt]: Adaptive RRT solved after 0.20 s with goal bias 0.350
+[INFO] [1776814449.238007467] [path_publisher_adaptive_rrt]: RESULT,planner=AdaptiveRRT,time_ms=5.81,path_length=26.26,smoothness=34.7323,success=1
+[INFO] [1776814449.238264806] [path_publisher_adaptive_rrt]: Adaptive Goal-Biased RRT found a maze path with 100 states in 5.81 ms
+1776814449.544339 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    RRT: Starting planning with 1 states already in datastructure
+Info:    RRT: Created 729 states
+Info:    Solution found in 0.003144 seconds
+[INFO] [1776814449.586463356] [path_publisher_adaptive_rrt]: ADAPTIVE_DEBUG,best_dist=0.000,stagnant_steps=0,goal_bias=0.350
+[INFO] [1776814449.586819979] [path_publisher_adaptive_rrt]: Adaptive RRT solved after 0.20 s with goal bias 0.350
+[INFO] [1776814449.592653738] [path_publisher_adaptive_rrt]: RESULT,planner=AdaptiveRRT,time_ms=4.37,path_length=26.52,smoothness=39.4303,success=1
+[INFO] [1776814449.592898632] [path_publisher_adaptive_rrt]: Adaptive Goal-Biased RRT found a maze path with 100 states in 4.37 ms
+1776814449.865140 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    RRT: Starting planning with 1 states already in datastructure
+Info:    RRT: Created 788 states
+Info:    Solution found in 0.003293 seconds
+[INFO] [1776814449.906008638] [path_publisher_adaptive_rrt]: ADAPTIVE_DEBUG,best_dist=0.000,stagnant_steps=0,goal_bias=0.350
+[INFO] [1776814449.906747463] [path_publisher_adaptive_rrt]: Adaptive RRT solved after 0.20 s with goal bias 0.350
+[INFO] [1776814449.913855751] [path_publisher_adaptive_rrt]: RESULT,planner=AdaptiveRRT,time_ms=5.54,path_length=27.73,smoothness=36.6843,success=1
+[INFO] [1776814449.914238922] [path_publisher_adaptive_rrt]: Adaptive Goal-Biased RRT found a maze path with 100 states in 5.54 ms
+1776814450.142541 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    RRT: Starting planning with 1 states already in datastructure
+Info:    RRT: Created 804 states
+Info:    Solution found in 0.004351 seconds
+[INFO] [1776814450.189838896] [path_publisher_adaptive_rrt]: ADAPTIVE_DEBUG,best_dist=0.000,stagnant_steps=0,goal_bias=0.350
+[INFO] [1776814450.190361215] [path_publisher_adaptive_rrt]: Adaptive RRT solved after 0.20 s with goal bias 0.350
+[INFO] [1776814450.199316581] [path_publisher_adaptive_rrt]: RESULT,planner=AdaptiveRRT,time_ms=6.53,path_length=28.75,smoothness=42.5023,success=1
+[INFO] [1776814450.199641414] [path_publisher_adaptive_rrt]: Adaptive Goal-Biased RRT found a maze path with 100 states in 6.53 ms
+1776814450.470003 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    RRT: Starting planning with 1 states already in datastructure
+Info:    RRT: Created 835 states
+Info:    Solution found in 0.008623 seconds
+[INFO] [1776814450.521379721] [path_publisher_adaptive_rrt]: ADAPTIVE_DEBUG,best_dist=0.000,stagnant_steps=0,goal_bias=0.350
+[INFO] [1776814450.521884965] [path_publisher_adaptive_rrt]: Adaptive RRT solved after 0.20 s with goal bias 0.350
+[INFO] [1776814450.537861294] [path_publisher_adaptive_rrt]: RESULT,planner=AdaptiveRRT,time_ms=10.67,path_length=27.75,smoothness=39.0334,success=1
+[INFO] [1776814450.538366637] [path_publisher_adaptive_rrt]: Adaptive Goal-Biased RRT found a maze path with 100 states in 10.67 ms
+1776814450.819093 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    RRT: Starting planning with 1 states already in datastructure
+Info:    RRT: Created 760 states
+Info:    Solution found in 0.003404 seconds
+[INFO] [1776814450.859561442] [path_publisher_adaptive_rrt]: ADAPTIVE_DEBUG,best_dist=0.000,stagnant_steps=0,goal_bias=0.350
+[INFO] [1776814450.859968717] [path_publisher_adaptive_rrt]: Adaptive RRT solved after 0.20 s with goal bias 0.350
+[INFO] [1776814450.866648801] [path_publisher_adaptive_rrt]: RESULT,planner=AdaptiveRRT,time_ms=5.21,path_length=28.44,smoothness=42.6398,success=1
+[INFO] [1776814450.866938908] [path_publisher_adaptive_rrt]: Adaptive Goal-Biased RRT found a maze path with 100 states in 5.21 ms
+1776814451.101596 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    RRT: Starting planning with 1 states already in datastructure
+Info:    RRT: Created 629 states
+Info:    Solution found in 0.003662 seconds
+[INFO] [1776814451.148808301] [path_publisher_adaptive_rrt]: ADAPTIVE_DEBUG,best_dist=0.000,stagnant_steps=0,goal_bias=0.350
+[INFO] [1776814451.149380794] [path_publisher_adaptive_rrt]: Adaptive RRT solved after 0.20 s with goal bias 0.350
+[INFO] [1776814451.156309262] [path_publisher_adaptive_rrt]: RESULT,planner=AdaptiveRRT,time_ms=6.44,path_length=25.58,smoothness=30.0775,success=1
+[INFO] [1776814451.156766613] [path_publisher_adaptive_rrt]: Adaptive Goal-Biased RRT found a maze path with 100 states in 6.44 ms
+1776814451.408124 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    RRT: Starting planning with 1 states already in datastructure
+Info:    RRT: Created 682 states
+Info:    Solution found in 0.003668 seconds
+[INFO] [1776814451.450376769] [path_publisher_adaptive_rrt]: ADAPTIVE_DEBUG,best_dist=0.000,stagnant_steps=0,goal_bias=0.350
+[INFO] [1776814451.451291238] [path_publisher_adaptive_rrt]: Adaptive RRT solved after 0.20 s with goal bias 0.350
+[INFO] [1776814451.463988531] [path_publisher_adaptive_rrt]: RESULT,planner=AdaptiveRRT,time_ms=7.06,path_length=30.08,smoothness=41.4707,success=1
+[INFO] [1776814451.464312739] [path_publisher_adaptive_rrt]: Adaptive Goal-Biased RRT found a maze path with 100 states in 7.06 ms
+1776814451.722302 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    RRT: Starting planning with 1 states already in datastructure
+Info:    RRT: Created 627 states
+Info:    Solution found in 0.003642 seconds
+[INFO] [1776814451.772002471] [path_publisher_adaptive_rrt]: ADAPTIVE_DEBUG,best_dist=0.000,stagnant_steps=0,goal_bias=0.350
+[INFO] [1776814451.772360458] [path_publisher_adaptive_rrt]: Adaptive RRT solved after 0.20 s with goal bias 0.350
+[INFO] [1776814451.777357181] [path_publisher_adaptive_rrt]: RESULT,planner=AdaptiveRRT,time_ms=5.11,path_length=25.86,smoothness=41.8492,success=1
+[INFO] [1776814451.777593999] [path_publisher_adaptive_rrt]: Adaptive Goal-Biased RRT found a maze path with 100 states in 5.11 ms
+1776814452.022136 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    RRT: Starting planning with 1 states already in datastructure
+Info:    RRT: Created 873 states
+Info:    Solution found in 0.004924 seconds
+[INFO] [1776814452.072161390] [path_publisher_adaptive_rrt]: ADAPTIVE_DEBUG,best_dist=0.000,stagnant_steps=0,goal_bias=0.350
+[INFO] [1776814452.072970203] [path_publisher_adaptive_rrt]: Adaptive RRT solved after 0.20 s with goal bias 0.350
+[INFO] [1776814452.083659318] [path_publisher_adaptive_rrt]: RESULT,planner=AdaptiveRRT,time_ms=7.40,path_length=28.78,smoothness=37.2373,success=1
+[INFO] [1776814452.083980069] [path_publisher_adaptive_rrt]: Adaptive Goal-Biased RRT found a maze path with 100 states in 7.40 ms
+1776814452.301504 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    RRT: Starting planning with 1 states already in datastructure
+Info:    RRT: Created 728 states
+Info:    Solution found in 0.005526 seconds
+[INFO] [1776814452.354099373] [path_publisher_adaptive_rrt]: ADAPTIVE_DEBUG,best_dist=0.000,stagnant_steps=0,goal_bias=0.350
+[INFO] [1776814452.354447689] [path_publisher_adaptive_rrt]: Adaptive RRT solved after 0.20 s with goal bias 0.350
+[INFO] [1776814452.360927645] [path_publisher_adaptive_rrt]: RESULT,planner=AdaptiveRRT,time_ms=7.00,path_length=28.02,smoothness=39.2279,success=1
+[INFO] [1776814452.361802555] [path_publisher_adaptive_rrt]: Adaptive Goal-Biased RRT found a maze path with 100 states in 7.00 ms
+1776814452.620188 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    RRT: Starting planning with 1 states already in datastructure
+Info:    RRT: Created 588 states
+Info:    Solution found in 0.003297 seconds
+[INFO] [1776814452.662935914] [path_publisher_adaptive_rrt]: ADAPTIVE_DEBUG,best_dist=0.000,stagnant_steps=0,goal_bias=0.350
+[INFO] [1776814452.663394446] [path_publisher_adaptive_rrt]: Adaptive RRT solved after 0.20 s with goal bias 0.350
+[INFO] [1776814452.670398737] [path_publisher_adaptive_rrt]: RESULT,planner=AdaptiveRRT,time_ms=5.00,path_length=27.30,smoothness=34.7481,success=1
+[INFO] [1776814452.670831395] [path_publisher_adaptive_rrt]: Adaptive Goal-Biased RRT found a maze path with 100 states in 5.00 ms
+1776814452.910193 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    RRT: Starting planning with 1 states already in datastructure
+Info:    RRT: Created 557 states
+Info:    Solution found in 0.005158 seconds
+[INFO] [1776814452.957207069] [path_publisher_adaptive_rrt]: ADAPTIVE_DEBUG,best_dist=0.000,stagnant_steps=0,goal_bias=0.350
+[INFO] [1776814452.957638452] [path_publisher_adaptive_rrt]: Adaptive RRT solved after 0.20 s with goal bias 0.350
+[INFO] [1776814452.964718977] [path_publisher_adaptive_rrt]: RESULT,planner=AdaptiveRRT,time_ms=6.70,path_length=24.95,smoothness=34.0794,success=1
+[INFO] [1776814452.965029732] [path_publisher_adaptive_rrt]: Adaptive Goal-Biased RRT found a maze path with 100 states in 6.70 ms
+1776814453.207793 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    RRT: Starting planning with 1 states already in datastructure
+Info:    RRT: Created 637 states
+Info:    Solution found in 0.004909 seconds
+[INFO] [1776814453.258874358] [path_publisher_adaptive_rrt]: ADAPTIVE_DEBUG,best_dist=0.000,stagnant_steps=0,goal_bias=0.350
+[INFO] [1776814453.259443501] [path_publisher_adaptive_rrt]: Adaptive RRT solved after 0.20 s with goal bias 0.350
+[INFO] [1776814453.268954073] [path_publisher_adaptive_rrt]: RESULT,planner=AdaptiveRRT,time_ms=7.95,path_length=28.44,smoothness=39.6388,success=1
+[INFO] [1776814453.269593107] [path_publisher_adaptive_rrt]: Adaptive Goal-Biased RRT found a maze path with 100 states in 7.95 ms
+1776814453.611602 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    RRT: Starting planning with 1 states already in datastructure
+Info:    RRT: Created 552 states
+Info:    Solution found in 0.003269 seconds
+[INFO] [1776814453.652085638] [path_publisher_adaptive_rrt]: ADAPTIVE_DEBUG,best_dist=0.000,stagnant_steps=0,goal_bias=0.350
+[INFO] [1776814453.652456435] [path_publisher_adaptive_rrt]: Adaptive RRT solved after 0.20 s with goal bias 0.350
+[INFO] [1776814453.664390862] [path_publisher_adaptive_rrt]: RESULT,planner=AdaptiveRRT,time_ms=4.48,path_length=27.86,smoothness=41.3256,success=1
+[INFO] [1776814453.665017908] [path_publisher_adaptive_rrt]: Adaptive Goal-Biased RRT found a maze path with 100 states in 4.48 ms
+1776814453.909958 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    RRT: Starting planning with 1 states already in datastructure
+Info:    RRT: Created 797 states
+Info:    Solution found in 0.009556 seconds
+[INFO] [1776814453.963863678] [path_publisher_adaptive_rrt]: ADAPTIVE_DEBUG,best_dist=0.000,stagnant_steps=0,goal_bias=0.350
+[INFO] [1776814453.964976045] [path_publisher_adaptive_rrt]: Adaptive RRT solved after 0.20 s with goal bias 0.350
+[INFO] [1776814453.976996706] [path_publisher_adaptive_rrt]: RESULT,planner=AdaptiveRRT,time_ms=13.08,path_length=30.88,smoothness=47.1930,success=1
+[INFO] [1776814453.977513953] [path_publisher_adaptive_rrt]: Adaptive Goal-Biased RRT found a maze path with 100 states in 13.08 ms
+1776814454.219880 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    RRT: Starting planning with 1 states already in datastructure
+Info:    RRT: Created 519 states
+Info:    Solution found in 0.003031 seconds
+[INFO] [1776814454.265508867] [path_publisher_adaptive_rrt]: ADAPTIVE_DEBUG,best_dist=0.000,stagnant_steps=0,goal_bias=0.350
+[INFO] [1776814454.266036938] [path_publisher_adaptive_rrt]: Adaptive RRT solved after 0.20 s with goal bias 0.350
+[INFO] [1776814454.273487238] [path_publisher_adaptive_rrt]: RESULT,planner=AdaptiveRRT,time_ms=4.81,path_length=29.90,smoothness=41.2470,success=1
+[INFO] [1776814454.273843750] [path_publisher_adaptive_rrt]: Adaptive Goal-Biased RRT found a maze path with 100 states in 4.81 ms
+1776814454.516692 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    RRT: Starting planning with 1 states already in datastructure
+Info:    RRT: Created 842 states
+Info:    Solution found in 0.003543 seconds
+[INFO] [1776814454.559214166] [path_publisher_adaptive_rrt]: ADAPTIVE_DEBUG,best_dist=0.000,stagnant_steps=0,goal_bias=0.350
+[INFO] [1776814454.559570363] [path_publisher_adaptive_rrt]: Adaptive RRT solved after 0.20 s with goal bias 0.350
+[INFO] [1776814454.565841607] [path_publisher_adaptive_rrt]: RESULT,planner=AdaptiveRRT,time_ms=4.93,path_length=30.17,smoothness=40.0162,success=1
+[INFO] [1776814454.566133270] [path_publisher_adaptive_rrt]: Adaptive Goal-Biased RRT found a maze path with 100 states in 4.93 ms
+1776814454.828012 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    RRT: Starting planning with 1 states already in datastructure
+Info:    RRT: Created 721 states
+Info:    Solution found in 0.003137 seconds
+[INFO] [1776814454.872828750] [path_publisher_adaptive_rrt]: ADAPTIVE_DEBUG,best_dist=0.000,stagnant_steps=0,goal_bias=0.350
+[INFO] [1776814454.873279152] [path_publisher_adaptive_rrt]: Adaptive RRT solved after 0.20 s with goal bias 0.350
+[INFO] [1776814454.883758475] [path_publisher_adaptive_rrt]: RESULT,planner=AdaptiveRRT,time_ms=4.73,path_length=30.28,smoothness=48.0359,success=1
+[INFO] [1776814454.884129895] [path_publisher_adaptive_rrt]: Adaptive Goal-Biased RRT found a maze path with 100 states in 4.73 ms
+1776814455.119214 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    RRT: Starting planning with 1 states already in datastructure
+Info:    RRT: Created 772 states
+Info:    Solution found in 0.003931 seconds
+[INFO] [1776814455.166109106] [path_publisher_adaptive_rrt]: ADAPTIVE_DEBUG,best_dist=0.000,stagnant_steps=0,goal_bias=0.350
+[INFO] [1776814455.166874909] [path_publisher_adaptive_rrt]: Adaptive RRT solved after 0.20 s with goal bias 0.350
+[INFO] [1776814455.175075681] [path_publisher_adaptive_rrt]: RESULT,planner=AdaptiveRRT,time_ms=7.21,path_length=29.16,smoothness=47.3504,success=1
+[INFO] [1776814455.175401079] [path_publisher_adaptive_rrt]: Adaptive Goal-Biased RRT found a maze path with 100 states in 7.21 ms
+1776814455.423966 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    RRT: Starting planning with 1 states already in datastructure
+Info:    RRT: Created 666 states
+Info:    Solution found in 0.004200 seconds
+[INFO] [1776814455.480830466] [path_publisher_adaptive_rrt]: ADAPTIVE_DEBUG,best_dist=0.000,stagnant_steps=0,goal_bias=0.350
+[INFO] [1776814455.481240539] [path_publisher_adaptive_rrt]: Adaptive RRT solved after 0.20 s with goal bias 0.350
+[INFO] [1776814455.489933997] [path_publisher_adaptive_rrt]: RESULT,planner=AdaptiveRRT,time_ms=6.43,path_length=26.40,smoothness=31.0404,success=1
+[INFO] [1776814455.490220857] [path_publisher_adaptive_rrt]: Adaptive Goal-Biased RRT found a maze path with 100 states in 6.43 ms
+1776814455.721175 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    RRT: Starting planning with 1 states already in datastructure
+Info:    RRT: Created 610 states
+Info:    Solution found in 0.004080 seconds
+[INFO] [1776814455.765716157] [path_publisher_adaptive_rrt]: ADAPTIVE_DEBUG,best_dist=0.000,stagnant_steps=0,goal_bias=0.350
+[INFO] [1776814455.766020437] [path_publisher_adaptive_rrt]: Adaptive RRT solved after 0.20 s with goal bias 0.350
+[INFO] [1776814455.772036253] [path_publisher_adaptive_rrt]: RESULT,planner=AdaptiveRRT,time_ms=5.42,path_length=26.99,smoothness=36.3384,success=1
+[INFO] [1776814455.772405807] [path_publisher_adaptive_rrt]: Adaptive Goal-Biased RRT found a maze path with 100 states in 5.42 ms

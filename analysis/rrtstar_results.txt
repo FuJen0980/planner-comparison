@@ -1,0 +1,270 @@
+1776814492.162051 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    RRTstar: No optimization objective specified. Defaulting to optimizing path length for the allowed planning time.
+Info:    RRTstar: Started planning with 1 states. Seeking a solution better than 0.00000.
+Info:    RRTstar: Initial k-nearest value of 25
+Info:    RRTstar: Found an initial solution with a cost of 22.71 in 1095 iterations (732 vertices in the graph)
+Info:    RRTstar: Created 257203 new states. Checked 105857406 rewire options. 1 goal states in tree. Final solution cost 17.668
+Info:    Solution found in 30.051198 seconds
+[INFO] [1776814523.575084695] [path_publisher_rrtstar]: RESULT,planner=AdaptiveRRT,time_ms=30053.69,path_length=17.67,smoothness=8.6967,success=1
+[INFO] [1776814523.575433834] [path_publisher_rrtstar]: OMPL RRT* found a maze path with 100 states in 30053.69 ms
+1776814524.167999 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    RRTstar: No optimization objective specified. Defaulting to optimizing path length for the allowed planning time.
+Info:    RRTstar: Started planning with 1 states. Seeking a solution better than 0.00000.
+Info:    RRTstar: Initial k-nearest value of 25
+Info:    RRTstar: Found an initial solution with a cost of 24.53 in 1185 iterations (657 vertices in the graph)
+Info:    RRTstar: Created 249346 new states. Checked 102346142 rewire options. 1 goal states in tree. Final solution cost 17.669
+Info:    Solution found in 30.066699 seconds
+[INFO] [1776814555.767941413] [path_publisher_rrtstar]: RESULT,planner=AdaptiveRRT,time_ms=30068.30,path_length=17.67,smoothness=8.4488,success=1
+[INFO] [1776814555.768267769] [path_publisher_rrtstar]: OMPL RRT* found a maze path with 100 states in 30068.30 ms
+1776814556.485329 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    RRTstar: No optimization objective specified. Defaulting to optimizing path length for the allowed planning time.
+Info:    RRTstar: Started planning with 1 states. Seeking a solution better than 0.00000.
+Info:    RRTstar: Initial k-nearest value of 25
+Info:    RRTstar: Found an initial solution with a cost of 21.55 in 1129 iterations (724 vertices in the graph)
+Info:    RRTstar: Created 257894 new states. Checked 106166946 rewire options. 1 goal states in tree. Final solution cost 17.654
+Info:    Solution found in 30.073136 seconds
+[INFO] [1776814587.638860440] [path_publisher_rrtstar]: RESULT,planner=AdaptiveRRT,time_ms=30074.96,path_length=17.65,smoothness=8.1632,success=1
+[INFO] [1776814587.639236461] [path_publisher_rrtstar]: OMPL RRT* found a maze path with 100 states in 30074.96 ms
+1776814588.242935 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    RRTstar: No optimization objective specified. Defaulting to optimizing path length for the allowed planning time.
+Info:    RRTstar: Started planning with 1 states. Seeking a solution better than 0.00000.
+Info:    RRTstar: Initial k-nearest value of 25
+Info:    RRTstar: Found an initial solution with a cost of 26.55 in 1082 iterations (549 vertices in the graph)
+Info:    RRTstar: Created 207629 new states. Checked 83857598 rewire options. 1 goal states in tree. Final solution cost 17.685
+Info:    Solution found in 30.063444 seconds
+[INFO] [1776814619.554618385] [path_publisher_rrtstar]: RESULT,planner=AdaptiveRRT,time_ms=30066.12,path_length=17.69,smoothness=8.2785,success=1
+[INFO] [1776814619.555048508] [path_publisher_rrtstar]: OMPL RRT* found a maze path with 100 states in 30066.12 ms
+1776814620.407575 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    RRTstar: No optimization objective specified. Defaulting to optimizing path length for the allowed planning time.
+Info:    RRTstar: Started planning with 1 states. Seeking a solution better than 0.00000.
+Info:    RRTstar: Initial k-nearest value of 25
+Info:    RRTstar: Found an initial solution with a cost of 22.40 in 1344 iterations (795 vertices in the graph)
+Info:    RRTstar: Created 210691 new states. Checked 85204878 rewire options. 1 goal states in tree. Final solution cost 17.693
+Info:    Solution found in 30.111874 seconds
+[INFO] [1776814651.674173836] [path_publisher_rrtstar]: RESULT,planner=AdaptiveRRT,time_ms=30113.50,path_length=17.69,smoothness=8.5522,success=1
+[INFO] [1776814651.674583495] [path_publisher_rrtstar]: OMPL RRT* found a maze path with 100 states in 30113.50 ms
+1776814652.322936 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    RRTstar: No optimization objective specified. Defaulting to optimizing path length for the allowed planning time.
+Info:    RRTstar: Started planning with 1 states. Seeking a solution better than 0.00000.
+Info:    RRTstar: Initial k-nearest value of 25
+Info:    RRTstar: Found an initial solution with a cost of 23.21 in 1185 iterations (585 vertices in the graph)
+Info:    RRTstar: Created 211842 new states. Checked 85711520 rewire options. 1 goal states in tree. Final solution cost 17.663
+Info:    Solution found in 30.039230 seconds
+[INFO] [1776814683.556667266] [path_publisher_rrtstar]: RESULT,planner=AdaptiveRRT,time_ms=30040.97,path_length=17.66,smoothness=8.5411,success=1
+[INFO] [1776814683.557081424] [path_publisher_rrtstar]: OMPL RRT* found a maze path with 100 states in 30040.97 ms
+1776814684.054510 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    RRTstar: No optimization objective specified. Defaulting to optimizing path length for the allowed planning time.
+Info:    RRTstar: Started planning with 1 states. Seeking a solution better than 0.00000.
+Info:    RRTstar: Initial k-nearest value of 25
+Info:    RRTstar: Found an initial solution with a cost of 22.08 in 935 iterations (531 vertices in the graph)
+Info:    RRTstar: Created 283247 new states. Checked 117558691 rewire options. 1 goal states in tree. Final solution cost 17.670
+Info:    Solution found in 30.067530 seconds
+[INFO] [1776814715.139052090] [path_publisher_rrtstar]: RESULT,planner=AdaptiveRRT,time_ms=30069.63,path_length=17.67,smoothness=8.8510,success=1
+[INFO] [1776814715.139510593] [path_publisher_rrtstar]: OMPL RRT* found a maze path with 100 states in 30069.63 ms
+1776814715.675806 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    RRTstar: No optimization objective specified. Defaulting to optimizing path length for the allowed planning time.
+Info:    RRTstar: Started planning with 1 states. Seeking a solution better than 0.00000.
+Info:    RRTstar: Initial k-nearest value of 25
+Info:    RRTstar: Found an initial solution with a cost of 22.85 in 1314 iterations (785 vertices in the graph)
+Info:    RRTstar: Created 275735 new states. Checked 114174707 rewire options. 1 goal states in tree. Final solution cost 17.655
+Info:    Solution found in 30.102157 seconds
+[INFO] [1776814747.383219842] [path_publisher_rrtstar]: RESULT,planner=AdaptiveRRT,time_ms=30104.59,path_length=17.66,smoothness=9.1926,success=1
+[INFO] [1776814747.383748892] [path_publisher_rrtstar]: OMPL RRT* found a maze path with 101 states in 30104.59 ms
+1776814747.966986 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    RRTstar: No optimization objective specified. Defaulting to optimizing path length for the allowed planning time.
+Info:    RRTstar: Started planning with 1 states. Seeking a solution better than 0.00000.
+Info:    RRTstar: Initial k-nearest value of 25
+Info:    RRTstar: Found an initial solution with a cost of 23.14 in 1206 iterations (679 vertices in the graph)
+Info:    RRTstar: Created 284107 new states. Checked 117946551 rewire options. 1 goal states in tree. Final solution cost 17.651
+Info:    Solution found in 30.027198 seconds
+[INFO] [1776814778.959413092] [path_publisher_rrtstar]: RESULT,planner=AdaptiveRRT,time_ms=30028.84,path_length=17.65,smoothness=8.5161,success=1
+[INFO] [1776814778.959685683] [path_publisher_rrtstar]: OMPL RRT* found a maze path with 101 states in 30028.84 ms
+1776814779.481009 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    RRTstar: No optimization objective specified. Defaulting to optimizing path length for the allowed planning time.
+Info:    RRTstar: Started planning with 1 states. Seeking a solution better than 0.00000.
+Info:    RRTstar: Initial k-nearest value of 25
+Info:    RRTstar: Found an initial solution with a cost of 21.84 in 989 iterations (578 vertices in the graph)
+Info:    RRTstar: Created 276700 new states. Checked 114608957 rewire options. 1 goal states in tree. Final solution cost 17.670
+Info:    Solution found in 30.101121 seconds
+[INFO] [1776814811.067360875] [path_publisher_rrtstar]: RESULT,planner=AdaptiveRRT,time_ms=30102.33,path_length=17.67,smoothness=8.6411,success=1
+[INFO] [1776814811.068456593] [path_publisher_rrtstar]: OMPL RRT* found a maze path with 100 states in 30102.33 ms
+1776814811.827482 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    RRTstar: No optimization objective specified. Defaulting to optimizing path length for the allowed planning time.
+Info:    RRTstar: Started planning with 1 states. Seeking a solution better than 0.00000.
+Info:    RRTstar: Initial k-nearest value of 25
+Info:    RRTstar: Found an initial solution with a cost of 22.77 in 925 iterations (582 vertices in the graph)
+Info:    RRTstar: Created 282906 new states. Checked 117404900 rewire options. 1 goal states in tree. Final solution cost 17.654
+Info:    Solution found in 30.036289 seconds
+[INFO] [1776814842.992060566] [path_publisher_rrtstar]: RESULT,planner=AdaptiveRRT,time_ms=30037.99,path_length=17.65,smoothness=8.2127,success=1
+[INFO] [1776814842.992358479] [path_publisher_rrtstar]: OMPL RRT* found a maze path with 100 states in 30037.99 ms
+1776814843.598531 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    RRTstar: No optimization objective specified. Defaulting to optimizing path length for the allowed planning time.
+Info:    RRTstar: Started planning with 1 states. Seeking a solution better than 0.00000.
+Info:    RRTstar: Initial k-nearest value of 25
+Info:    RRTstar: Found an initial solution with a cost of 21.64 in 1458 iterations (742 vertices in the graph)
+Info:    RRTstar: Created 279223 new states. Checked 115744307 rewire options. 1 goal states in tree. Final solution cost 17.684
+Info:    Solution found in 30.087661 seconds
+[INFO] [1776814875.300980580] [path_publisher_rrtstar]: RESULT,planner=AdaptiveRRT,time_ms=30092.09,path_length=17.68,smoothness=8.5850,success=1
+[INFO] [1776814875.301381490] [path_publisher_rrtstar]: OMPL RRT* found a maze path with 100 states in 30092.09 ms
+1776814875.856256 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    RRTstar: No optimization objective specified. Defaulting to optimizing path length for the allowed planning time.
+Info:    RRTstar: Started planning with 1 states. Seeking a solution better than 0.00000.
+Info:    RRTstar: Initial k-nearest value of 25
+Info:    RRTstar: Found an initial solution with a cost of 22.90 in 1053 iterations (626 vertices in the graph)
+Info:    RRTstar: Created 282367 new states. Checked 117161811 rewire options. 1 goal states in tree. Final solution cost 17.667
+Info:    Solution found in 30.044828 seconds
+[INFO] [1776814906.859960129] [path_publisher_rrtstar]: RESULT,planner=AdaptiveRRT,time_ms=30050.29,path_length=17.67,smoothness=8.6725,success=1
+[INFO] [1776814906.860205988] [path_publisher_rrtstar]: OMPL RRT* found a maze path with 100 states in 30050.29 ms
+1776814907.378786 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    RRTstar: No optimization objective specified. Defaulting to optimizing path length for the allowed planning time.
+Info:    RRTstar: Started planning with 1 states. Seeking a solution better than 0.00000.
+Info:    RRTstar: Initial k-nearest value of 25
+Info:    RRTstar: Found an initial solution with a cost of 23.28 in 1338 iterations (668 vertices in the graph)
+Info:    RRTstar: Created 280682 new states. Checked 116401876 rewire options. 1 goal states in tree. Final solution cost 17.687
+Info:    Solution found in 30.034833 seconds
+[INFO] [1776814938.937161944] [path_publisher_rrtstar]: RESULT,planner=AdaptiveRRT,time_ms=30040.27,path_length=17.69,smoothness=8.6351,success=1
+[INFO] [1776814938.937412356] [path_publisher_rrtstar]: OMPL RRT* found a maze path with 100 states in 30040.27 ms
+1776814939.568973 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    RRTstar: No optimization objective specified. Defaulting to optimizing path length for the allowed planning time.
+Info:    RRTstar: Started planning with 1 states. Seeking a solution better than 0.00000.
+Info:    RRTstar: Initial k-nearest value of 25
+Info:    RRTstar: Found an initial solution with a cost of 21.16 in 1221 iterations (724 vertices in the graph)
+Info:    RRTstar: Created 280142 new states. Checked 116158336 rewire options. 1 goal states in tree. Final solution cost 17.673
+Info:    Solution found in 30.032581 seconds
+[INFO] [1776814970.567429108] [path_publisher_rrtstar]: RESULT,planner=AdaptiveRRT,time_ms=30035.16,path_length=17.67,smoothness=8.3993,success=1
+[INFO] [1776814970.567658304] [path_publisher_rrtstar]: OMPL RRT* found a maze path with 100 states in 30035.16 ms
+1776814971.091444 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    RRTstar: No optimization objective specified. Defaulting to optimizing path length for the allowed planning time.
+Info:    RRTstar: Started planning with 1 states. Seeking a solution better than 0.00000.
+Info:    RRTstar: Initial k-nearest value of 25
+Info:    RRTstar: Found an initial solution with a cost of 22.88 in 1502 iterations (779 vertices in the graph)
+Info:    RRTstar: Created 279617 new states. Checked 115921607 rewire options. 1 goal states in tree. Final solution cost 17.685
+Info:    Solution found in 30.111390 seconds
+[INFO] [1776815002.577651929] [path_publisher_rrtstar]: RESULT,planner=AdaptiveRRT,time_ms=30113.14,path_length=17.68,smoothness=8.8215,success=1
+[INFO] [1776815002.578049750] [path_publisher_rrtstar]: OMPL RRT* found a maze path with 100 states in 30113.14 ms
+1776815003.261752 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    RRTstar: No optimization objective specified. Defaulting to optimizing path length for the allowed planning time.
+Info:    RRTstar: Started planning with 1 states. Seeking a solution better than 0.00000.
+Info:    RRTstar: Initial k-nearest value of 25
+Info:    RRTstar: Found an initial solution with a cost of 25.71 in 1237 iterations (659 vertices in the graph)
+Info:    RRTstar: Created 279314 new states. Checked 115785257 rewire options. 1 goal states in tree. Final solution cost 17.653
+Info:    Solution found in 30.014799 seconds
+[INFO] [1776815034.461601049] [path_publisher_rrtstar]: RESULT,planner=AdaptiveRRT,time_ms=30016.83,path_length=17.65,smoothness=8.5102,success=1
+[INFO] [1776815034.461875522] [path_publisher_rrtstar]: OMPL RRT* found a maze path with 100 states in 30016.83 ms
+1776815035.071782 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    RRTstar: No optimization objective specified. Defaulting to optimizing path length for the allowed planning time.
+Info:    RRTstar: Started planning with 1 states. Seeking a solution better than 0.00000.
+Info:    RRTstar: Initial k-nearest value of 25
+Info:    RRTstar: Found an initial solution with a cost of 25.59 in 1282 iterations (738 vertices in the graph)
+Info:    RRTstar: Created 280791 new states. Checked 116451035 rewire options. 1 goal states in tree. Final solution cost 17.682
+Info:    Solution found in 30.104666 seconds
+[INFO] [1776815066.061026506] [path_publisher_rrtstar]: RESULT,planner=AdaptiveRRT,time_ms=30106.37,path_length=17.68,smoothness=8.2666,success=1
+[INFO] [1776815066.061239924] [path_publisher_rrtstar]: OMPL RRT* found a maze path with 100 states in 30106.37 ms
+1776815066.757419 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    RRTstar: No optimization objective specified. Defaulting to optimizing path length for the allowed planning time.
+Info:    RRTstar: Started planning with 1 states. Seeking a solution better than 0.00000.
+Info:    RRTstar: Initial k-nearest value of 25
+Info:    RRTstar: Found an initial solution with a cost of 23.02 in 912 iterations (507 vertices in the graph)
+Info:    RRTstar: Created 279259 new states. Checked 115760507 rewire options. 1 goal states in tree. Final solution cost 17.674
+Info:    Solution found in 30.015791 seconds
+[INFO] [1776815097.781301733] [path_publisher_rrtstar]: RESULT,planner=AdaptiveRRT,time_ms=30020.51,path_length=17.67,smoothness=8.5488,success=1
+[INFO] [1776815097.781508374] [path_publisher_rrtstar]: OMPL RRT* found a maze path with 100 states in 30020.51 ms
+1776815098.531111 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    RRTstar: No optimization objective specified. Defaulting to optimizing path length for the allowed planning time.
+Info:    RRTstar: Started planning with 1 states. Seeking a solution better than 0.00000.
+Info:    RRTstar: Initial k-nearest value of 25
+Info:    RRTstar: Found an initial solution with a cost of 24.17 in 1361 iterations (732 vertices in the graph)
+Info:    RRTstar: Created 276731 new states. Checked 114622907 rewire options. 1 goal states in tree. Final solution cost 17.654
+Info:    Solution found in 30.067874 seconds
+[INFO] [1776815129.632722886] [path_publisher_rrtstar]: RESULT,planner=AdaptiveRRT,time_ms=30070.08,path_length=17.65,smoothness=8.5714,success=1
+[INFO] [1776815129.633194411] [path_publisher_rrtstar]: OMPL RRT* found a maze path with 100 states in 30070.08 ms
+1776815130.182181 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    RRTstar: No optimization objective specified. Defaulting to optimizing path length for the allowed planning time.
+Info:    RRTstar: Started planning with 1 states. Seeking a solution better than 0.00000.
+Info:    RRTstar: Initial k-nearest value of 25
+Info:    RRTstar: Found an initial solution with a cost of 22.04 in 796 iterations (472 vertices in the graph)
+Info:    RRTstar: Created 275280 new states. Checked 113969957 rewire options. 1 goal states in tree. Final solution cost 17.677
+Info:    Solution found in 30.064932 seconds
+[INFO] [1776815161.244463187] [path_publisher_rrtstar]: RESULT,planner=AdaptiveRRT,time_ms=30066.60,path_length=17.68,smoothness=8.5333,success=1
+[INFO] [1776815161.244978231] [path_publisher_rrtstar]: OMPL RRT* found a maze path with 100 states in 30066.60 ms
+1776815161.871851 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    RRTstar: No optimization objective specified. Defaulting to optimizing path length for the allowed planning time.
+Info:    RRTstar: Started planning with 1 states. Seeking a solution better than 0.00000.
+Info:    RRTstar: Initial k-nearest value of 25
+Info:    RRTstar: Found an initial solution with a cost of 21.11 in 1456 iterations (962 vertices in the graph)
+Info:    RRTstar: Created 281318 new states. Checked 116688712 rewire options. 1 goal states in tree. Final solution cost 17.676
+Info:    Solution found in 30.005481 seconds
+[INFO] [1776815192.904514346] [path_publisher_rrtstar]: RESULT,planner=AdaptiveRRT,time_ms=30006.88,path_length=17.68,smoothness=8.3368,success=1
+[INFO] [1776815192.904904698] [path_publisher_rrtstar]: OMPL RRT* found a maze path with 100 states in 30006.88 ms
+1776815193.469840 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    RRTstar: No optimization objective specified. Defaulting to optimizing path length for the allowed planning time.
+Info:    RRTstar: Started planning with 1 states. Seeking a solution better than 0.00000.
+Info:    RRTstar: Initial k-nearest value of 25
+Info:    RRTstar: Found an initial solution with a cost of 23.64 in 1212 iterations (762 vertices in the graph)
+Info:    RRTstar: Created 269871 new states. Checked 111538012 rewire options. 1 goal states in tree. Final solution cost 17.668
+Info:    Solution found in 30.088042 seconds
+[INFO] [1776815224.820062197] [path_publisher_rrtstar]: RESULT,planner=AdaptiveRRT,time_ms=30089.11,path_length=17.67,smoothness=8.8074,success=1
+[INFO] [1776815224.820401598] [path_publisher_rrtstar]: OMPL RRT* found a maze path with 100 states in 30089.11 ms
+1776815225.526490 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    RRTstar: No optimization objective specified. Defaulting to optimizing path length for the allowed planning time.
+Info:    RRTstar: Started planning with 1 states. Seeking a solution better than 0.00000.
+Info:    RRTstar: Initial k-nearest value of 25
+Info:    RRTstar: Found an initial solution with a cost of 23.18 in 1499 iterations (787 vertices in the graph)
+Info:    RRTstar: Created 251070 new states. Checked 103115955 rewire options. 1 goal states in tree. Final solution cost 17.659
+Info:    Solution found in 30.098251 seconds
+[INFO] [1776815256.927742590] [path_publisher_rrtstar]: RESULT,planner=AdaptiveRRT,time_ms=30100.46,path_length=17.66,smoothness=8.6104,success=1
+[INFO] [1776815256.928073928] [path_publisher_rrtstar]: OMPL RRT* found a maze path with 100 states in 30100.46 ms
+1776815257.533414 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    RRTstar: No optimization objective specified. Defaulting to optimizing path length for the allowed planning time.
+Info:    RRTstar: Started planning with 1 states. Seeking a solution better than 0.00000.
+Info:    RRTstar: Initial k-nearest value of 25
+Info:    RRTstar: Found an initial solution with a cost of 22.18 in 1801 iterations (1144 vertices in the graph)
+Info:    RRTstar: Created 248271 new states. Checked 101866692 rewire options. 1 goal states in tree. Final solution cost 17.678
+Info:    Solution found in 30.010357 seconds
+[INFO] [1776815288.724528602] [path_publisher_rrtstar]: RESULT,planner=AdaptiveRRT,time_ms=30012.25,path_length=17.68,smoothness=9.0347,success=1
+[INFO] [1776815288.724865426] [path_publisher_rrtstar]: OMPL RRT* found a maze path with 100 states in 30012.25 ms
+1776815289.208471 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    RRTstar: No optimization objective specified. Defaulting to optimizing path length for the allowed planning time.
+Info:    RRTstar: Started planning with 1 states. Seeking a solution better than 0.00000.
+Info:    RRTstar: Initial k-nearest value of 25
+Info:    RRTstar: Found an initial solution with a cost of 23.63 in 1129 iterations (735 vertices in the graph)
+Info:    RRTstar: Created 267956 new states. Checked 110678177 rewire options. 1 goal states in tree. Final solution cost 17.649
+Info:    Solution found in 30.091672 seconds
+[INFO] [1776815320.533019311] [path_publisher_rrtstar]: RESULT,planner=AdaptiveRRT,time_ms=30093.79,path_length=17.65,smoothness=8.5802,success=1
+[INFO] [1776815320.533302734] [path_publisher_rrtstar]: OMPL RRT* found a maze path with 100 states in 30093.79 ms
+1776815321.082923 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    RRTstar: No optimization objective specified. Defaulting to optimizing path length for the allowed planning time.
+Info:    RRTstar: Started planning with 1 states. Seeking a solution better than 0.00000.
+Info:    RRTstar: Initial k-nearest value of 25
+Info:    RRTstar: Found an initial solution with a cost of 25.11 in 1179 iterations (724 vertices in the graph)
+Info:    RRTstar: Created 268135 new states. Checked 110758548 rewire options. 1 goal states in tree. Final solution cost 17.663
+Info:    Solution found in 30.084547 seconds
+[INFO] [1776815352.215678797] [path_publisher_rrtstar]: RESULT,planner=AdaptiveRRT,time_ms=30086.12,path_length=17.66,smoothness=8.4172,success=1
+[INFO] [1776815352.215877060] [path_publisher_rrtstar]: OMPL RRT* found a maze path with 100 states in 30086.12 ms
+1776815352.808539 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    RRTstar: No optimization objective specified. Defaulting to optimizing path length for the allowed planning time.
+Info:    RRTstar: Started planning with 1 states. Seeking a solution better than 0.00000.
+Info:    RRTstar: Initial k-nearest value of 25
+Info:    RRTstar: Found an initial solution with a cost of 23.01 in 1358 iterations (827 vertices in the graph)
+Info:    RRTstar: Created 279137 new states. Checked 115705607 rewire options. 1 goal states in tree. Final solution cost 17.665
+Info:    Solution found in 30.051342 seconds
+[INFO] [1776815384.342296551] [path_publisher_rrtstar]: RESULT,planner=AdaptiveRRT,time_ms=30053.54,path_length=17.66,smoothness=8.5067,success=1
+[INFO] [1776815384.344417459] [path_publisher_rrtstar]: OMPL RRT* found a maze path with 100 states in 30053.54 ms
+1776815385.047870 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    RRTstar: No optimization objective specified. Defaulting to optimizing path length for the allowed planning time.
+Info:    RRTstar: Started planning with 1 states. Seeking a solution better than 0.00000.
+Info:    RRTstar: Initial k-nearest value of 25
+Info:    RRTstar: Found an initial solution with a cost of 25.84 in 651 iterations (364 vertices in the graph)
+Info:    RRTstar: Created 273069 new states. Checked 112975007 rewire options. 1 goal states in tree. Final solution cost 17.664
+Info:    Solution found in 30.054568 seconds
+[INFO] [1776815416.103168008] [path_publisher_rrtstar]: RESULT,planner=AdaptiveRRT,time_ms=30056.50,path_length=17.66,smoothness=8.7782,success=1
+[INFO] [1776815416.104182522] [path_publisher_rrtstar]: OMPL RRT* found a maze path with 100 states in 30056.50 ms
+1776815416.701948 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Info:    RRTstar: No optimization objective specified. Defaulting to optimizing path length for the allowed planning time.
+Info:    RRTstar: Started planning with 1 states. Seeking a solution better than 0.00000.
+Info:    RRTstar: Initial k-nearest value of 25
+Info:    RRTstar: Found an initial solution with a cost of 24.25 in 1240 iterations (632 vertices in the graph)
+Info:    RRTstar: Created 280115 new states. Checked 116146159 rewire options. 1 goal states in tree. Final solution cost 17.657
+Info:    Solution found in 30.105638 seconds
+[INFO] [1776815447.756452545] [path_publisher_rrtstar]: RESULT,planner=AdaptiveRRT,time_ms=30107.94,path_length=17.66,smoothness=8.5645,success=1
+[INFO] [1776815447.756725277] [path_publisher_rrtstar]: OMPL RRT* found a maze path with 100 states in 30107.94 ms

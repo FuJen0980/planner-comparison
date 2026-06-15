@@ -1,0 +1,210 @@
+1776814333.896767 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Debug:   RRT: Planner range detected to be 2.561250
+Info:    RRT: Starting planning with 1 states already in datastructure
+Info:    RRT: Created 377 states
+Info:    Solution found in 0.002361 seconds
+[INFO] [1776814333.933869498] [path_publisher]: RESULT,planner=AdaptiveRRT,time_ms=3.68,path_length=31.22,smoothness=21.3993,success=1
+[INFO] [1776814333.934436165] [path_publisher]: OMPL found a maze path with 100 states in 3.68 ms
+1776814334.185283 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Debug:   RRT: Planner range detected to be 2.561250
+Info:    RRT: Starting planning with 1 states already in datastructure
+Info:    RRT: Created 515 states
+Info:    Solution found in 0.002494 seconds
+[INFO] [1776814334.234914514] [path_publisher]: RESULT,planner=AdaptiveRRT,time_ms=4.06,path_length=29.53,smoothness=22.2913,success=1
+[INFO] [1776814334.235691039] [path_publisher]: OMPL found a maze path with 100 states in 4.06 ms
+1776814334.465278 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Debug:   RRT: Planner range detected to be 2.561250
+Info:    RRT: Starting planning with 1 states already in datastructure
+Info:    RRT: Created 289 states
+Info:    Solution found in 0.003997 seconds
+[INFO] [1776814334.585881272] [path_publisher]: RESULT,planner=AdaptiveRRT,time_ms=6.27,path_length=26.13,smoothness=19.6054,success=1
+[INFO] [1776814334.586738275] [path_publisher]: OMPL found a maze path with 100 states in 6.27 ms
+1776814334.823989 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Debug:   RRT: Planner range detected to be 2.561250
+Info:    RRT: Starting planning with 1 states already in datastructure
+Info:    RRT: Created 329 states
+Info:    Solution found in 0.002497 seconds
+[INFO] [1776814334.880052211] [path_publisher]: RESULT,planner=AdaptiveRRT,time_ms=3.93,path_length=29.16,smoothness=18.8990,success=1
+[INFO] [1776814334.880806690] [path_publisher]: OMPL found a maze path with 100 states in 3.93 ms
+1776814335.106430 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Debug:   RRT: Planner range detected to be 2.561250
+Info:    RRT: Starting planning with 1 states already in datastructure
+Info:    RRT: Created 174 states
+Info:    Solution found in 0.002604 seconds
+[INFO] [1776814335.158768490] [path_publisher]: RESULT,planner=AdaptiveRRT,time_ms=3.96,path_length=27.60,smoothness=18.9053,success=1
+[INFO] [1776814335.159120928] [path_publisher]: OMPL found a maze path with 100 states in 3.96 ms
+1776814335.369515 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Debug:   RRT: Planner range detected to be 2.561250
+Info:    RRT: Starting planning with 1 states already in datastructure
+Info:    RRT: Created 435 states
+Info:    Solution found in 0.010382 seconds
+[INFO] [1776814335.434339344] [path_publisher]: RESULT,planner=AdaptiveRRT,time_ms=11.83,path_length=28.63,smoothness=22.8480,success=1
+[INFO] [1776814335.434840807] [path_publisher]: OMPL found a maze path with 100 states in 11.83 ms
+1776814335.649254 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Debug:   RRT: Planner range detected to be 2.561250
+Info:    RRT: Starting planning with 1 states already in datastructure
+Info:    RRT: Created 859 states
+Info:    Solution found in 0.003604 seconds
+[INFO] [1776814335.700737965] [path_publisher]: RESULT,planner=AdaptiveRRT,time_ms=5.01,path_length=35.14,smoothness=31.1055,success=1
+[INFO] [1776814335.701118180] [path_publisher]: OMPL found a maze path with 100 states in 5.01 ms
+1776814335.908332 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Debug:   RRT: Planner range detected to be 2.561250
+Info:    RRT: Starting planning with 1 states already in datastructure
+Info:    RRT: Created 418 states
+Info:    Solution found in 0.003862 seconds
+[INFO] [1776814335.957315256] [path_publisher]: RESULT,planner=AdaptiveRRT,time_ms=5.18,path_length=30.40,smoothness=22.5553,success=1
+[INFO] [1776814335.958208638] [path_publisher]: OMPL found a maze path with 100 states in 5.18 ms
+1776814336.174936 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Debug:   RRT: Planner range detected to be 2.561250
+Info:    RRT: Starting planning with 1 states already in datastructure
+Info:    RRT: Created 292 states
+Info:    Solution found in 0.002787 seconds
+[INFO] [1776814336.212481464] [path_publisher]: RESULT,planner=AdaptiveRRT,time_ms=4.19,path_length=29.18,smoothness=20.3687,success=1
+[INFO] [1776814336.212713270] [path_publisher]: OMPL found a maze path with 100 states in 4.19 ms
+1776814336.445375 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Debug:   RRT: Planner range detected to be 2.561250
+Info:    RRT: Starting planning with 1 states already in datastructure
+Info:    RRT: Created 618 states
+Info:    Solution found in 0.004889 seconds
+[INFO] [1776814336.495312984] [path_publisher]: RESULT,planner=AdaptiveRRT,time_ms=6.90,path_length=37.05,smoothness=23.4161,success=1
+[INFO] [1776814336.495557147] [path_publisher]: OMPL found a maze path with 100 states in 6.90 ms
+1776814336.755764 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Debug:   RRT: Planner range detected to be 2.561250
+Info:    RRT: Starting planning with 1 states already in datastructure
+Info:    RRT: Created 588 states
+Info:    Solution found in 0.009829 seconds
+[INFO] [1776814336.820189424] [path_publisher]: RESULT,planner=AdaptiveRRT,time_ms=11.64,path_length=27.12,smoothness=17.9882,success=1
+[INFO] [1776814336.821077523] [path_publisher]: OMPL found a maze path with 100 states in 11.64 ms
+1776814337.143212 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Debug:   RRT: Planner range detected to be 2.561250
+Info:    RRT: Starting planning with 1 states already in datastructure
+Info:    RRT: Created 386 states
+Info:    Solution found in 0.002404 seconds
+[INFO] [1776814337.189087241] [path_publisher]: RESULT,planner=AdaptiveRRT,time_ms=3.51,path_length=30.65,smoothness=19.8308,success=1
+[INFO] [1776814337.189550578] [path_publisher]: OMPL found a maze path with 100 states in 3.51 ms
+1776814337.448484 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Debug:   RRT: Planner range detected to be 2.561250
+Info:    RRT: Starting planning with 1 states already in datastructure
+Info:    RRT: Created 312 states
+Info:    Solution found in 0.002657 seconds
+[INFO] [1776814337.500441175] [path_publisher]: RESULT,planner=AdaptiveRRT,time_ms=3.99,path_length=31.47,smoothness=29.5862,success=1
+[INFO] [1776814337.500799994] [path_publisher]: OMPL found a maze path with 100 states in 3.99 ms
+1776814337.764259 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Debug:   RRT: Planner range detected to be 2.561250
+Info:    RRT: Starting planning with 1 states already in datastructure
+Info:    RRT: Created 217 states
+Info:    Solution found in 0.001390 seconds
+[INFO] [1776814337.798103683] [path_publisher]: RESULT,planner=AdaptiveRRT,time_ms=2.53,path_length=32.99,smoothness=26.5505,success=1
+[INFO] [1776814337.798349203] [path_publisher]: OMPL found a maze path with 100 states in 2.53 ms
+1776814338.010135 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Debug:   RRT: Planner range detected to be 2.561250
+Info:    RRT: Starting planning with 1 states already in datastructure
+Info:    RRT: Created 343 states
+Info:    Solution found in 0.002401 seconds
+[INFO] [1776814338.055855791] [path_publisher]: RESULT,planner=AdaptiveRRT,time_ms=3.49,path_length=38.98,smoothness=31.1967,success=1
+[INFO] [1776814338.056103804] [path_publisher]: OMPL found a maze path with 100 states in 3.49 ms
+1776814338.273637 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Debug:   RRT: Planner range detected to be 2.561250
+Info:    RRT: Starting planning with 1 states already in datastructure
+Info:    RRT: Created 270 states
+Info:    Solution found in 0.002670 seconds
+[INFO] [1776814338.323778728] [path_publisher]: RESULT,planner=AdaptiveRRT,time_ms=3.97,path_length=34.63,smoothness=28.3671,success=1
+[INFO] [1776814338.325864536] [path_publisher]: OMPL found a maze path with 100 states in 3.97 ms
+1776814338.535142 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Debug:   RRT: Planner range detected to be 2.561250
+Info:    RRT: Starting planning with 1 states already in datastructure
+Info:    RRT: Created 300 states
+Info:    Solution found in 0.002345 seconds
+[INFO] [1776814338.582543175] [path_publisher]: RESULT,planner=AdaptiveRRT,time_ms=5.24,path_length=34.07,smoothness=24.1777,success=1
+[INFO] [1776814338.584587540] [path_publisher]: OMPL found a maze path with 100 states in 5.24 ms
+1776814338.801053 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Debug:   RRT: Planner range detected to be 2.561250
+Info:    RRT: Starting planning with 1 states already in datastructure
+Info:    RRT: Created 440 states
+Info:    Solution found in 0.002385 seconds
+[INFO] [1776814338.841243326] [path_publisher]: RESULT,planner=AdaptiveRRT,time_ms=3.65,path_length=32.68,smoothness=24.3190,success=1
+[INFO] [1776814338.841693578] [path_publisher]: OMPL found a maze path with 100 states in 3.65 ms
+1776814339.170572 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Debug:   RRT: Planner range detected to be 2.561250
+Info:    RRT: Starting planning with 1 states already in datastructure
+Info:    RRT: Created 179 states
+Info:    Solution found in 0.001261 seconds
+[INFO] [1776814339.214905226] [path_publisher]: RESULT,planner=AdaptiveRRT,time_ms=2.33,path_length=31.30,smoothness=23.5081,success=1
+[INFO] [1776814339.215416407] [path_publisher]: OMPL found a maze path with 100 states in 2.33 ms
+1776814339.472166 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Debug:   RRT: Planner range detected to be 2.561250
+Info:    RRT: Starting planning with 1 states already in datastructure
+Info:    RRT: Created 403 states
+Info:    Solution found in 0.004186 seconds
+[INFO] [1776814339.538775335] [path_publisher]: RESULT,planner=AdaptiveRRT,time_ms=6.47,path_length=28.36,smoothness=23.3820,success=1
+[INFO] [1776814339.539351286] [path_publisher]: OMPL found a maze path with 100 states in 6.47 ms
+1776814339.767979 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Debug:   RRT: Planner range detected to be 2.561250
+Info:    RRT: Starting planning with 1 states already in datastructure
+Info:    RRT: Created 453 states
+Info:    Solution found in 0.002411 seconds
+[INFO] [1776814339.813780327] [path_publisher]: RESULT,planner=AdaptiveRRT,time_ms=3.42,path_length=34.38,smoothness=37.8511,success=1
+[INFO] [1776814339.814053270] [path_publisher]: OMPL found a maze path with 100 states in 3.42 ms
+1776814340.095127 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Debug:   RRT: Planner range detected to be 2.561250
+Info:    RRT: Starting planning with 1 states already in datastructure
+Info:    RRT: Created 499 states
+Info:    Solution found in 0.004996 seconds
+[INFO] [1776814340.147111062] [path_publisher]: RESULT,planner=AdaptiveRRT,time_ms=6.71,path_length=31.18,smoothness=26.5318,success=1
+[INFO] [1776814340.147381491] [path_publisher]: OMPL found a maze path with 100 states in 6.71 ms
+1776814340.379820 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Debug:   RRT: Planner range detected to be 2.561250
+Info:    RRT: Starting planning with 1 states already in datastructure
+Info:    RRT: Created 345 states
+Info:    Solution found in 0.003577 seconds
+[INFO] [1776814340.439591604] [path_publisher]: RESULT,planner=AdaptiveRRT,time_ms=5.37,path_length=28.56,smoothness=27.6386,success=1
+[INFO] [1776814340.440412485] [path_publisher]: OMPL found a maze path with 100 states in 5.37 ms
+1776814340.657686 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Debug:   RRT: Planner range detected to be 2.561250
+Info:    RRT: Starting planning with 1 states already in datastructure
+Info:    RRT: Created 447 states
+Info:    Solution found in 0.002377 seconds
+[INFO] [1776814340.710746951] [path_publisher]: RESULT,planner=AdaptiveRRT,time_ms=3.68,path_length=29.69,smoothness=24.7340,success=1
+[INFO] [1776814340.711049631] [path_publisher]: OMPL found a maze path with 100 states in 3.68 ms
+1776814340.945147 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Debug:   RRT: Planner range detected to be 2.561250
+Info:    RRT: Starting planning with 1 states already in datastructure
+Info:    RRT: Created 269 states
+Info:    Solution found in 0.004067 seconds
+[INFO] [1776814341.013273690] [path_publisher]: RESULT,planner=AdaptiveRRT,time_ms=6.18,path_length=29.55,smoothness=19.9173,success=1
+[INFO] [1776814341.013966197] [path_publisher]: OMPL found a maze path with 100 states in 6.18 ms
+1776814341.338896 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Debug:   RRT: Planner range detected to be 2.561250
+Info:    RRT: Starting planning with 1 states already in datastructure
+Info:    RRT: Created 190 states
+Info:    Solution found in 0.005488 seconds
+[INFO] [1776814341.411985459] [path_publisher]: RESULT,planner=AdaptiveRRT,time_ms=10.09,path_length=32.41,smoothness=22.7504,success=1
+[INFO] [1776814341.413187924] [path_publisher]: OMPL found a maze path with 100 states in 10.09 ms
+1776814341.697119 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Debug:   RRT: Planner range detected to be 2.561250
+Info:    RRT: Starting planning with 1 states already in datastructure
+Info:    RRT: Created 199 states
+Info:    Solution found in 0.001325 seconds
+[INFO] [1776814341.738742506] [path_publisher]: RESULT,planner=AdaptiveRRT,time_ms=2.54,path_length=31.29,smoothness=22.5796,success=1
+[INFO] [1776814341.739182105] [path_publisher]: OMPL found a maze path with 100 states in 2.54 ms
+1776814342.077947 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Debug:   RRT: Planner range detected to be 2.561250
+Info:    RRT: Starting planning with 1 states already in datastructure
+Info:    RRT: Created 568 states
+Info:    Solution found in 0.006245 seconds
+[INFO] [1776814342.162837117] [path_publisher]: RESULT,planner=AdaptiveRRT,time_ms=8.22,path_length=32.38,smoothness=34.9784,success=1
+[INFO] [1776814342.163753321] [path_publisher]: OMPL found a maze path with 100 states in 8.22 ms
+1776814342.495131 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Debug:   RRT: Planner range detected to be 2.561250
+Info:    RRT: Starting planning with 1 states already in datastructure
+Info:    RRT: Created 309 states
+Info:    Solution found in 0.002638 seconds
+[INFO] [1776814342.558112816] [path_publisher]: RESULT,planner=AdaptiveRRT,time_ms=6.14,path_length=29.92,smoothness=29.8575,success=1
+[INFO] [1776814342.558780379] [path_publisher]: OMPL found a maze path with 100 states in 6.14 ms
+1776814342.809248 [8] path_publi: selected interface "lo" is not multicast-capable: disabling multicast
+Debug:   RRT: Planner range detected to be 2.561250
+Info:    RRT: Starting planning with 1 states already in datastructure
+Info:    RRT: Created 431 states
+Info:    Solution found in 0.002537 seconds
+[INFO] [1776814342.848444102] [path_publisher]: RESULT,planner=AdaptiveRRT,time_ms=4.56,path_length=33.75,smoothness=25.5101,success=1
+[INFO] [1776814342.848759957] [path_publisher]: OMPL found a maze path with 100 states in 4.56 ms
